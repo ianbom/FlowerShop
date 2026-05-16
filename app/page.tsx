@@ -42,8 +42,8 @@ const productImages = [
   "https://images.unsplash.com/photo-1558350315-8aa00e8e4590?auto=format&fit=crop&w=700&h=840&q=85",
 ];
 
-const dailyFlowerImage = "https://images.unsplash.com/photo-1567696153798-9111f9cd3d0d?auto=format&fit=crop&w=900&h=620&q=85";
-const stepsImage = "https://images.unsplash.com/photo-1523224042829-4731dd15a3bb?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D";
+const thoughtLeftImage = "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=760&h=520&q=90";
+const thoughtRightImage = "https://images.unsplash.com/photo-1523224042829-4731dd15a3bb?auto=format&fit=crop&w=900&h=520&q=90";
 
 const services = [
   ["Easy Payment", "Multiple secure payment options for a smooth and worry-free checkout."],
@@ -86,6 +86,8 @@ export default function Home() {
 
       <main>
         <HeroCarousel />
+
+       
 
         <section className="best-sellers section js-reveal">
           <div className="container">
@@ -138,24 +140,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="promo-section js-reveal">
-          <div className="container promo-grid">
-            <div className="daily-image">
-              <Image src={dailyFlowerImage} alt="Fresh daily flower bouquet from Unsplash" width={900} height={620} />
-            </div>
-            <div className="promo-copy">
-              <h2>Daily Flowers</h2>
-              <p>
-                Fresh Picks, Every Single Day -- We hand-select and arrange fresh blooms daily to bring you beautiful,
-                ready-to-order bouquets that match the mood, season, or latest floral trends. Whether you&apos;re celebrating
-                something special or just want to brighten someone&apos;s day, our Daily Flowers are the perfect grab-and-go
-                option--fresh, fast, and always stunning.
-              </p>
-              <a className="btn-outline wide" href="#">See More</a>
-            </div>
-          </div>
-        </section>
-
         <section className="occasion-section js-reveal">
           <div className="container occasion-grid">
             <div>
@@ -177,20 +161,23 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="steps-section js-reveal">
-          <div className="container steps-grid">
-            <Image className="steps-art" src={stepsImage} alt="Florist preparing flowers from Unsplash" width={520} height={520} />
-            <div>
-              <h2>Simple Steps to Order Your Flowers</h2>
-              <p>
-                Ordering flowers with us is quick, simple, and stress-free. Choose your favorite bouquet, fill in the
-                delivery details, and complete your payment -- done! We&apos;ll take care of the rest and deliver your flowers
-                fresh and on time.
-              </p>
-              <a className="btn-outline wide" href="#">How To Order?</a>
-            </div>
+         <section className="thought-section js-reveal">
+          <div className="thought-left" aria-hidden="true">
+            <Image src={thoughtRightImage} alt="" fill sizes="50vw" />
+          </div>
+          <div className="thought-copy">
+            <h2>So, what are you<br />thinking of today?</h2>
+            <p>
+              Our community of floral creatives are ready to design and hand-deliver art that&apos;s meaningful and moment
+              worthy. Floral arrangements specifically crafted for your needs.
+            </p>
+            <a href="#" className="thought-button">Celebrate Moments</a>
+          </div>
+          <div className="thought-right">
+            <Image src={thoughtLeftImage} alt="Hand holding a peach flower bouquet" fill sizes="50vw" />
           </div>
         </section>
+
       </main>
 
       <footer className="footer js-reveal">

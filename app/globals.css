@@ -335,6 +335,91 @@ img {
   background: var(--color-accent-yellow);
 }
 
+.thought-section {
+  min-height: 520px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  overflow: hidden;
+  background: var(--color-ivory);
+}
+
+.thought-left,
+.thought-right {
+  position: relative;
+  min-height: 520px;
+}
+
+.thought-left {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.thought-right {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.thought-left img,
+.thought-right img {
+  object-fit: cover;
+}
+
+.thought-left img {
+  object-position: left center;
+}
+
+.thought-right img {
+  object-position: center center;
+}
+
+.thought-copy {
+  grid-column: 1;
+  grid-row: 1;
+  z-index: 2;
+  width: min(100% - 120px, 420px);
+  margin: auto 70px auto auto;
+  text-align: center;
+  color: var(--color-text-dark);
+}
+
+.thought-copy h2 {
+  margin: 0 0 24px;
+  color: var(--color-text-dark);
+  font-size: 43px;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: 0;
+}
+
+.thought-copy p {
+  margin: 0 auto 26px;
+  max-width: 360px;
+  color: var(--color-text-body);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.72;
+}
+
+.thought-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 142px;
+  height: 44px;
+  padding: 0 22px;
+  border-radius: 4px;
+  background: var(--color-text-dark);
+  color: var(--color-ivory);
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 0 8px 18px rgba(48, 43, 58, 0.18);
+}
+
+.thought-button:hover {
+  background: var(--color-primary-pink);
+}
+
 .js-reveal {
   opacity: 0;
   transform: translateY(34px);
@@ -887,6 +972,36 @@ img {
   .steps-grid,
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .thought-section {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .thought-left,
+  .thought-right {
+    grid-column: 1;
+    min-height: 310px;
+  }
+
+  .thought-left {
+    grid-row: 1;
+  }
+
+  .thought-copy {
+    grid-column: 1;
+    grid-row: 1;
+    width: min(100% - 42px, 360px);
+    margin: auto;
+  }
+
+  .thought-copy h2 {
+    font-size: 32px;
+  }
+
+  .thought-right {
+    grid-row: 2;
   }
 
   .service-items {
